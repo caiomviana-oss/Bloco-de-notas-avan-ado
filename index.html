@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloco de Notas Avançado</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <img src="https://www.sp.senai.br/images/senai.svg" alt="Logo do SENAI" class="logo">
+            <h1>Bloco de Notas Avançado</h1>
+        </header>
+        
+        <section class="conteudo">
+            <p>Este bloco possui duas sessões: uma <b>anotação permanente</b> (LocalStorage) e um <b>rascunho temporário</b> (SessionStorage).</p>
+            
+            <div class="grupo-formulario">
+                <label for="nota-permanente"> Anotação Permanente</label>
+                <textarea id="nota-permanente" rows="6" placeholder="Digite aqui..."></textarea>
+                <span id="contador">Caracteres: 0</span>
+            </div>
+
+            <div class="grupo-formulario">
+                <label for="nota-rascunho"> Rascunho Temporário</label>
+                <textarea id="nota-rascunho" rows="6" placeholder="Digite aqui..."></textarea>
+                <small>(Será apagado ao fechar o navegador)</small>
+            </div>
+
+            <div class="grupo-formulario botoes">
+                <button id="limpar-permanente"> Limpar Permanente</button>
+                <button id="limpar-rascunho"> Limpar Rascunho</button>
+                <button id="exportar-txt"> Exportar TXT</button>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
